@@ -97,7 +97,7 @@ By day, I ship multiplayer runtime systems and real-hardware performance work on
 **Infrastructure, Build & Profiling**  
 ![Arch Linux](https://img.shields.io/badge/-Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
 ![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
-![Ninja](https://img.shields.io/badge/-Ninja-222222?style=flat-square&logoColor=white)
+![Ninja](https://img.shields.io/badge/Ninja-222222?style=flat-square&logo=ninja&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
