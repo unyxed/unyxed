@@ -18,9 +18,9 @@
 
 # Mehrad
 
-### Software / Systems Engineer · Final-Year CS Student
+### Systems, Performance & GPU Engineer · Final-Year CS Student
 
-*Want To Be All Things.*
+*If it waits on memory, I take it personally.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1A1A2E?style=for-the-badge)](https://www.linkedin.com/in/unyxed)
 [![Email](https://img.shields.io/badge/Email-Reach_out-1A1A2E?style=for-the-badge)](mailto:mi.mehrad.m@gmail.com)
@@ -38,7 +38,7 @@
 |    | |            .'  \  |  /  '.           .'  \  |  /  '.            |
 |    | |           /  \  \ | /  /  \         /  \  \ | /  /  \           |
 | [] | |          |  ---  \|/  ---  |       |  ---  \|/  ---  |          |    > booting unyxed...
-|    | |          |  ----( @ )----  |       |  ----( @ )----  |          |    > booting operation finished successfully
+|    | |          |  ----( @ )----  |       |  ----( @ )----  |          |    > checking frame times & cache lines
 |    | |          |  ---  /|\  ---  |       |  ---  /|\  ---  |          |    > welcome back: unyxed!
 | [] | |           \  /  / | \  \  /         \  /  / | \  \  /           |
 |    | |            '.  /  |  \  .'           '.  /  |  \  .'            |
@@ -53,54 +53,62 @@
 
 ## About
 
-I'm a final-year CS student and software/systems engineer. By day I ship gameplay systems and performance work for multiplayer games on Roblox and Meta Horizon.
+Final-year CS student focused on **systems engineering, performance optimization, GPUs/CUDA, HPC, and AI infrastructure**.
 
-Recently, I've developed a keen interest in GPUs: how they're built, how they schedule work, and how to keep thousands of threads busy instead of waiting on memory. I'm actively learning CUDA and massively parallel systems programming, the part of computing where performance stops being a detail and becomes the whole design.
+By day, I ship multiplayer runtime systems and real-hardware performance work on Roblox and Meta Horizon. Outside of work, I build profiling tools, C++ systems utilities, and hand-written CUDA kernels, mostly chasing bottlenecks down to the layer where performance stops being an afterthought and becomes the architecture.
 
-I like taking something apart until I understand every layer, then building it back from scratch. It started with a software renderer in C++ and it's heading toward the silicon.
-
-**Currently:** GPU architecture · CUDA · parallel programming models · performance engineering
+**Focus:** C++ · CUDA & GPU Architecture · Profiling & Benchmarking · Distributed/HPC Systems · AI Infrastructure
 
 ---
 
-## Featured Projects
+## Featured Work
 
-- **[Tiny Renderer](https://github.com/unyxed/Tiny-Renderer)**: a software 3D renderer in C++17. OBJ loading, 3D rotation, perspective projection, back-face culling, and wireframe rasterization into a CPU framebuffer (SDL2 only displays the result).
-- **[RocketBoost](https://github.com/unyxed/RocketBoost)**: a physics-based rocket landing game, with the gameplay written in C++ as a Godot 4 GDExtension.
-- **[Tiny Webcrawler](https://github.com/unyxed/tiny-webcrawler)**: an async Python crawler with a concurrency cap, link and content extraction, and JSON reports.
+- **[gpu-lab](https://github.com/unyxed/gpu-lab)** `CUDA · C++20 · CMake · Nsight`  
+  Bottom-up GPU performance lab: hand-written CUDA kernels, RAII wrappers (`DeviceBuffer`, `GpuTimer`, `CUDA_CHECK`), Release `-lineinfo` builds for Nsight profiling, and CPU/PyTorch reference verification with recorded benchmark tables.
+
+- **[nodespec](https://github.com/unyxed/nodespec)** `TypeScript · Next.js 16 · PostgreSQL`  
+  Full-stack SFF AI/HPC workstation configurator and storefront with a shared pure hardware compatibility solver, atomic checkout (`Supabase RPC` + local JSON fallback), 17-SKU inventory dashboard, and 19 Vitest unit/API tests.
+
+- **[studia](https://github.com/unyxed/studia)** `Rust · GPUI · SQLite`  
+  Local-first Linux desktop workspace built around a single-worker SQLite core (WAL, foreign keys, migrations, pre-migration backups) and a read-only transactional importer with secret-safe reporting.
+
+- **[rbx-perf](https://github.com/unyxed/rbx-perf)** `TypeScript · Node.js · ADB · MCP`  
+  Zero-code mobile performance profiler and benchmarking workbench over USB. Decodes MicroProfiler LibMP 1.1 captures in ~170 ms, slices synced `scrcpy`+`ffmpeg` hitch clips, emits thermal-guarded regression verdicts (`IMPROVED` / `REGRESSED` / `INCONCLUSIVE`), and ships a 9-tool stdio MCP server plus local flame-graph UI.
+
+- **[ccrun](https://github.com/unyxed/ccrun)** `Python · Textual · Go testers`  
+  Local CLI and TUI runner for CodeCrafters stages that builds/caches testers, runs compile hooks, feeds fixtures, and tracks history offline (used alongside my C++ builds: [`cpp-shell`](https://github.com/unyxed/cpp-shell), [`cpp-tokenizer`](https://github.com/unyxed/cpp-tokenizer), [`cpp-grep`](https://github.com/unyxed/cpp-grep)).
+
+- **[omarchy-prism](https://github.com/unyxed/omarchy-prism)** `QML · Quickshell · Linux`  
+  Theme-aware desktop widgets for Omarchy with CPU/RAM and GPU telemetry gauges, per-thread load detail, and persistent multi-monitor layout.
 
 ---
 
-## Tech Stack
+## Stack
 
-**Languages**
-
+**Systems & Languages**  
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![GLSL](https://img.shields.io/badge/-GLSL-5586A4?style=flat-square&logoColor=white)
-
-**Graphics, GPU & Engines**
-
-![OpenGL](https://img.shields.io/badge/-OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![CUDA](https://img.shields.io/badge/-CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Software Rendering](https://img.shields.io/badge/-Software_Rendering-5586A4?style=flat-square&logoColor=white)
-![SDL2](https://img.shields.io/badge/-SDL2-1A1A2E?style=flat-square&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/-Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
-![Godot](https://img.shields.io/badge/-Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+
+**Infrastructure, Build & Profiling**  
+![Arch Linux](https://img.shields.io/badge/-Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
+![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![Ninja](https://img.shields.io/badge/-Ninja-222222?style=flat-square&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Also Shipped With**  
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Roblox Studio](https://img.shields.io/badge/-Roblox_Studio-00A2FF?style=flat-square&logo=roblox&logoColor=white)
 ![Meta Horizon](https://img.shields.io/badge/-Meta_Horizon-0467DF?style=flat-square&logo=meta&logoColor=white)
-
-**Tools & Environment**
-
-![Linux](https://img.shields.io/badge/-Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
 ---
 
