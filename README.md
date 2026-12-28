@@ -20,8 +20,6 @@
 
 ### Systems, Performance & GPU Engineer · Final-Year CS Student
 
-*If it waits on memory, I take it personally.*
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1A1A2E?style=for-the-badge)](https://www.linkedin.com/in/unyxed)
 [![Email](https://img.shields.io/badge/Email-Reach_out-1A1A2E?style=for-the-badge)](mailto:mi.mehrad.m@gmail.com)
 
@@ -55,7 +53,7 @@
 
 Final-year CS student focused on **systems engineering, performance optimization, GPUs/CUDA, HPC, and AI infrastructure**.
 
-By day, I ship multiplayer runtime systems and real-hardware performance work on Roblox and Meta Horizon. Outside of work, I build profiling tools, C++ systems utilities, and hand-written CUDA kernels, mostly chasing bottlenecks down to the layer where performance stops being an afterthought and becomes the architecture.
+By day, I ship multiplayer runtime systems and real-hardware performance work on Roblox and Meta Horizon. Outside of work, I build profiling tools, C++ systems utilities, and hand-crafted CUDA kernels. Constantly trying to learning about **systems, extreme co-design, HPC, AI Infrastructure, GPU Programming at massive scales**, and trying to maximize speed and performance.
 
 **Focus:** C++ · CUDA & GPU Architecture · Profiling & Benchmarking · Distributed/HPC Systems · AI Infrastructure
 
